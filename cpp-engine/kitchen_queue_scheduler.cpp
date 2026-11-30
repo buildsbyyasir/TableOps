@@ -2,6 +2,7 @@
 // Input rows: order_id,prep_minutes,minutes_until_promise (one per line on stdin).
 // Build: g++ -std=c++20 -O2 -Wall -Wextra -pedantic kitchen_queue_scheduler.cpp -o kitchen_queue_scheduler
 // Run:   printf "A12,8,14\nB07,5,7\n" | ./kitchen_queue_scheduler
+#include <stdexcept>
 #include <algorithm>
 #include <iostream>
 #include <sstream>
